@@ -1,8 +1,12 @@
-# Test Driving NCFPS
+# Trying out NCFPS
 
-If you don't have Mathematica already and would like to take NCFPS for a spin, there are a few options available.
+If you already have Mathematica, the quickest way to try out NCFPS is to follow the steps in our [installation section](https://github.com/LBerlin/NCFPS-MMA#installation) to install and load the package.
 
-## Wolfram Cloud
+## Don't Have Mathematica?
+
+If you don't have Mathematica already but would like to take NCFPS for a spin, fret not! There are a few options available.
+
+### Wolfram Cloud
 
 To get started with NCFPS with minimal setup and installation, you can sign up for a free [Wolfram Cloud](https://www.wolframcloud.com/) account. Wolfram Cloud allows you to run Mathematica notebooks in the cloud, either through your web browser or a mobile app.
 
@@ -16,7 +20,7 @@ In the notebook paste and execute the commands from our [installation section](h
 
 Then compute away!
 
-## Wolfram Engine
+### Wolfram Engine
 
 Another free option for trying out NCFPS is the Wolfram Engine. The [Wolfram Engine overview page](https://www.wolfram.com/engine/) provides instructions for how to download and install on your local machine.
 
